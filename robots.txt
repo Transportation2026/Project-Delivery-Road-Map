@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://transportation2026.github.io/Project-Delivery-Road-Map/sitemap.xml
+Disallow: /
